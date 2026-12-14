@@ -26,6 +26,12 @@ for(const recipe of recipes){
  const image=images[recipe.slug];check(Boolean(image),`${recipe.slug}: missing approved image`);
  if(image){const metadata=await sharp(path.join(root,'public',image.src)).metadata();check(metadata.width===image.width && metadata.height===image.height,`${recipe.slug}: image dimensions incorrect`);check(metadata.width>=1400,`${recipe.slug}: master below display requirement`);check(schema.image[0].startsWith('https://gochujang.net/images/recipes/'),`${recipe.slug}: image URL not absolute`);}
 }
+for (const route of ['recipes', 'collections/traditional', 'collections/modern', 'collections/fusion']) {
+ const $ = load(await read(`dist/${route}/index.html`));
+ const grid = $('.collection-grid');
+ const heading = grid.prev('h2');
+ check(grid.length === 1 && heading.text() === 'Recipe list', `${route}: recipe cards need a level-two section heading`);
+}
 const htmlFiles=[];
 async function walk(dir){for(const entry of await readdir(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())await walk(file);else if(entry.name.endsWith('.html'))htmlFiles.push(file);}}
 await walk(path.join(root,'dist'));
