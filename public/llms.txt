@@ -1,0 +1,26 @@
+# Gochujang — The Seoul Table
+
+> 14 published Korean and gochujang recipes across traditional, modern, and fusion lanes by Oak and Main Developers LLC, with Korean fermented jang comparisons and USDA FSIS safety benchmarks.
+
+## Canonical Markdown Mirrors
+
+- [A little heat. A deeper story.](https://gochujang.net/index.md)
+- [Follow your appetite.](https://gochujang.net/recipes.md)
+- [Traditional recipes.](https://gochujang.net/collections/traditional.md)
+- [Modern recipes.](https://gochujang.net/collections/modern.md)
+- [Fusion recipes.](https://gochujang.net/collections/fusion.md)
+- [Rooted in Korea. Room to explore.](https://gochujang.net/about.md)
+- [Baechu Kimchi](https://gochujang.net/recipes/baechu-kimchi.md)
+- [Buldak Fire Noodles](https://gochujang.net/recipes/buldak-fire-noodles.md)
+- [Doenjang Jjigae](https://gochujang.net/recipes/doenjang-jjigae.md)
+- [Dolsot Bibimbap](https://gochujang.net/recipes/dolsot-bibimbap.md)
+- [Gochujang Birria Tacos](https://gochujang.net/recipes/gochujang-birria-tacos.md)
+- [Gochujang Bolognese](https://gochujang.net/recipes/gochujang-bolognese.md)
+- [Gochujang Dark Chocolate Tart](https://gochujang.net/recipes/gochujang-dark-chocolate-tart.md)
+- [Gochujang-Glazed Galbi Short Ribs](https://gochujang.net/recipes/gochujang-glazed-galbi-short-ribs.md)
+- [Gochujang-Miso Black Cod](https://gochujang.net/recipes/gochujang-miso-black-cod.md)
+- [Gochujang Shakshuka](https://gochujang.net/recipes/gochujang-shakshuka.md)
+- [Kimchi Jjigae](https://gochujang.net/recipes/kimchi-jjigae.md)
+- [Rosé Tteokbokki](https://gochujang.net/recipes/rose-tteokbokki.md)
+- [Ssam with Ssamjang](https://gochujang.net/recipes/ssam-with-ssamjang.md)
+- [Yangnyeom Fried Chicken](https://gochujang.net/recipes/yangnyeom-fried-chicken.md)

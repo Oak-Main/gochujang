@@ -1,0 +1,227 @@
+{
+  "version": 2,
+  "master_checks": true,
+  "domain": "gochujang.net",
+  "site_url": "https://gochujang.net",
+  "origin": "https://gochujang.net",
+  "dist_dir": "dist",
+  "name": "Gochujang — The Seoul Table",
+  "description": "14 published Korean and gochujang recipes across traditional, modern, and fusion lanes by Oak and Main Developers LLC, with Korean fermented jang comparisons and USDA FSIS safety benchmarks.",
+  "stale_blacklist": [
+    "aggregateRating",
+    "NutritionInformation",
+    "toolautosubmit"
+  ],
+  "canonical_facts": [
+    {
+      "id": "gochujang-published-recipes",
+      "value": "14",
+      "jurisdiction": "US",
+      "applies_to": "Published Korean and gochujang recipes across traditional (3), modern (5), and fusion (6) lanes on gochujang.net",
+      "effective_on": "2026-12-14",
+      "source_title": "Gochujang Recipe Collection",
+      "source_url": "https://gochujang.net/recipes/",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "usda-fsis-safe-temperatures",
+      "value": "165°F (74°C)",
+      "jurisdiction": "US",
+      "applies_to": "USDA FSIS safe minimum internal temperature for poultry and reheated leftovers (160°F ground meats, 145°F + 3-minute rest whole pork/beef)",
+      "effective_on": "2026-01-01",
+      "source_title": "USDA FSIS Safe Minimum Internal Temperature Chart",
+      "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "fda-food-allergens",
+      "value": "soy, wheat, sesame, fish, or crustacean shellfish",
+      "jurisdiction": "US",
+      "applies_to": "Major food allergens commonly present in packaged Korean jang pastes, soy sauces, and fish sauces",
+      "effective_on": "2026-01-01",
+      "source_title": "FDA Food Allergies Guidance",
+      "source_url": "https://www.fda.gov/food/food-labeling-nutrition/food-allergies",
+      "verified_on": "2026-12-14"
+    },
+    {
+      "id": "ftc-255-no-affiliate-links",
+      "value": "zero affiliate links",
+      "jurisdiction": "US",
+      "applies_to": "FTC 16 CFR Part 255 truthful disclosure posture for Gochujang (gochujang.net)",
+      "effective_on": "2026-11-18",
+      "source_title": "16 CFR Part 255 — Guides Concerning Use of Endorsements and Testimonials in Advertising",
+      "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "verified_on": "2026-12-14"
+    }
+  ],
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "file": "index.html",
+      "title": "Gochujang Recipes & Korean Jang Guide",
+      "description": "14 Korean and gochujang recipes plus Korean fermented jang paste comparisons and USDA FSIS cooking safety guidance."
+    },
+    {
+      "id": "recipes",
+      "path": "/recipes/",
+      "file": "recipes/index.html",
+      "title": "All 14 Korean & Gochujang Recipes",
+      "description": "Searchable index of all 14 published traditional, modern, and fusion recipes on Gochujang.net."
+    },
+    {
+      "id": "collection-traditional",
+      "path": "/collections/traditional/",
+      "file": "collections/traditional/index.html",
+      "title": "Traditional Korean Recipes (3 Dishes)",
+      "description": "Foundational Korean recipes: Dolsot Bibimbap, Kimchi Jjigae, and Doenjang Jjigae."
+    },
+    {
+      "id": "collection-modern",
+      "path": "/collections/modern/",
+      "file": "collections/modern/index.html",
+      "title": "Modern Korean & Gochujang Recipes (5 Dishes)",
+      "description": "Modern Korean recipes: Gochujang-Glazed Galbi, Yangnyeom Fried Chicken, Buldak Fire Noodles, Baechu Kimchi, and Ssam with Ssamjang."
+    },
+    {
+      "id": "collection-fusion",
+      "path": "/collections/fusion/",
+      "file": "collections/fusion/index.html",
+      "title": "Gochujang Fusion Recipes (6 Dishes)",
+      "description": "Fusion recipes: Rosé Tteokbokki, Gochujang-Miso Black Cod, Bolognese, Birria Tacos, Shakshuka, and Dark Chocolate Tart."
+    },
+    {
+      "id": "about",
+      "path": "/about/",
+      "file": "about/index.html",
+      "title": "Our Approach & Editorial Methodology",
+      "description": "Oak and Main Developers LLC editorial methodology, lane definitions, AI imagery notice, and zero-fabrication policy."
+    },
+    {
+      "id": "recipe-baechu-kimchi",
+      "path": "/recipes/baechu-kimchi/",
+      "file": "recipes/baechu-kimchi/index.html",
+      "title": "Modern Baechu Kimchi with Gochujang Recipe",
+      "description": "Quick-brined bite-size napa cabbage kimchi enriched with gochujang, gochugaru, fish sauce, and salted shrimp."
+    },
+    {
+      "id": "recipe-buldak-fire-noodles",
+      "path": "/recipes/buldak-fire-noodles/",
+      "file": "recipes/buldak-fire-noodles/index.html",
+      "title": "Buldak Fire Noodles Recipe",
+      "description": "From-scratch fiery gochujang-gochugaru chicken and wheat noodles with thermometer-checked 165°F (74°C) chicken."
+    },
+    {
+      "id": "recipe-doenjang-jjigae",
+      "path": "/recipes/doenjang-jjigae/",
+      "file": "recipes/doenjang-jjigae/index.html",
+      "title": "Doenjang Jjigae Recipe",
+      "description": "Traditional fermented soybean paste stew with anchovy-kelp stock, firm tofu, zucchini, potato, and optional gochujang."
+    },
+    {
+      "id": "recipe-dolsot-bibimbap",
+      "path": "/recipes/dolsot-bibimbap/",
+      "file": "recipes/dolsot-bibimbap/index.html",
+      "title": "Dolsot Bibimbap Recipe",
+      "description": "Stone-bowl crispy-crust rice with separately seasoned banchan vegetables, beef, egg, and table-side gochujang sauce."
+    },
+    {
+      "id": "recipe-gochujang-birria-tacos",
+      "path": "/recipes/gochujang-birria-tacos/",
+      "file": "recipes/gochujang-birria-tacos/index.html",
+      "title": "Gochujang Birria Tacos Recipe",
+      "description": "Fusion beef chuck birria combining dried Mexican chilies and gochujang consommé with griddled corn tortillas."
+    },
+    {
+      "id": "recipe-gochujang-bolognese",
+      "path": "/recipes/gochujang-bolognese/",
+      "file": "recipes/gochujang-bolognese/index.html",
+      "title": "Gochujang Bolognese Recipe",
+      "description": "Slow-simmered ground beef ragù layered with fermented gochujang, tomato paste, white wine, and milk."
+    },
+    {
+      "id": "recipe-gochujang-dark-chocolate-tart",
+      "path": "/recipes/gochujang-dark-chocolate-tart/",
+      "file": "recipes/gochujang-dark-chocolate-tart/index.html",
+      "title": "Gochujang Dark Chocolate Tart Recipe",
+      "description": "64-70% dark chocolate ganache infused with measured gochujang and honey in a crisp cocoa tart shell."
+    },
+    {
+      "id": "recipe-gochujang-glazed-galbi-short-ribs",
+      "path": "/recipes/gochujang-glazed-galbi-short-ribs/",
+      "file": "recipes/gochujang-glazed-galbi-short-ribs/index.html",
+      "title": "Gochujang-Glazed Galbi Short Ribs Recipe",
+      "description": "Slow-braised bone-in beef short ribs in Asian pear and gochujang marinade finished with a sticky broiled glaze."
+    },
+    {
+      "id": "recipe-gochujang-miso-black-cod",
+      "path": "/recipes/gochujang-miso-black-cod/",
+      "file": "recipes/gochujang-miso-black-cod/index.html",
+      "title": "Gochujang-Miso Black Cod Recipe",
+      "description": "24-hour white miso and gochujang cured sablefish broiled to a deeply caramelized lacquered finish."
+    },
+    {
+      "id": "recipe-gochujang-shakshuka",
+      "path": "/recipes/gochujang-shakshuka/",
+      "file": "recipes/gochujang-shakshuka/index.html",
+      "title": "Gochujang Shakshuka Recipe",
+      "description": "Skillet eggs poached in roasted red pepper, crushed tomato, soy sauce, and gochujang sauce topped with feta."
+    },
+    {
+      "id": "recipe-kimchi-jjigae",
+      "path": "/recipes/kimchi-jjigae/",
+      "file": "recipes/kimchi-jjigae/index.html",
+      "title": "Kimchi Jjigae Recipe",
+      "description": "Traditional mature sour kimchi and pork belly stew simmered with tofu slabs, gochujang, and gochugaru."
+    },
+    {
+      "id": "recipe-rose-tteokbokki",
+      "path": "/recipes/rose-tteokbokki/",
+      "file": "recipes/rose-tteokbokki/index.html",
+      "title": "Rosé Tteokbokki Recipe",
+      "description": "Chewy cylinder rice cakes and fish cakes simmered in a creamy gochujang, tomato, and heavy cream sauce."
+    },
+    {
+      "id": "recipe-ssam-with-ssamjang",
+      "path": "/recipes/ssam-with-ssamjang/",
+      "file": "recipes/ssam-with-ssamjang/index.html",
+      "title": "Ssam with Ssamjang Recipe",
+      "description": "Lettuce and perilla wrap spread with house-mixed doenjang-gochujang ssamjang, cho-gochujang, and seared pork."
+    },
+    {
+      "id": "recipe-yangnyeom-fried-chicken",
+      "path": "/recipes/yangnyeom-fried-chicken/",
+      "file": "recipes/yangnyeom-fried-chicken/index.html",
+      "title": "Yangnyeom Fried Chicken Recipe",
+      "description": "Brined, starch-coated, double-fried chicken wings cooked to 165°F (74°C) and tossed in glossy gochujang glaze."
+    }
+  ],
+  "fanout_queries": [
+    {
+      "query": "How do gochujang, doenjang, ssamjang, gochugaru, guk-ganjang, jin-ganjang, and aekjeot differ in Korean cooking?",
+      "page_id": "home"
+    },
+    {
+      "query": "When should I use Gochujang.net and check packaged jang allergen labels and USDA FSIS safe cooking temperatures?",
+      "page_id": "home"
+    }
+  ],
+  "vector_targets": [
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "korean-fermented-jang-pastes-compared",
+      "queries": [
+        "How do gochujang, doenjang, ssamjang, gochugaru, guk-ganjang, jin-ganjang, and aekjeot compare in base, fermentation, heat, sodium, and substitution limits?"
+      ]
+    },
+    {
+      "path": "/",
+      "file": "index.html",
+      "section_id": "when-to-use-gochujang-net",
+      "queries": [
+        "When should I use Gochujang.net and check packaged Korean jang allergen labels and USDA FSIS safe minimum internal temperatures?"
+      ]
+    }
+  ]
+}

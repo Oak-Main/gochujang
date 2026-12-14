@@ -72,6 +72,292 @@
           "value": "noindex, follow"
         }
       ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/about{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/about.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/traditional{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/collections/traditional.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/modern{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/collections/modern.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/collections/fusion{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/collections/fusion.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/baechu-kimchi{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/baechu-kimchi.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/buldak-fire-noodles{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/buldak-fire-noodles.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/doenjang-jjigae{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/doenjang-jjigae.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/dolsot-bibimbap{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/dolsot-bibimbap.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-birria-tacos{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-birria-tacos.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-bolognese{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-bolognese.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-dark-chocolate-tart{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-dark-chocolate-tart.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-glazed-galbi-short-ribs{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-glazed-galbi-short-ribs.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-miso-black-cod{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-miso-black-cod.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/gochujang-shakshuka{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/gochujang-shakshuka.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/kimchi-jjigae{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/kimchi-jjigae.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/rose-tteokbokki{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/rose-tteokbokki.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/ssam-with-ssamjang{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/ssam-with-ssamjang.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/recipes/yangnyeom-fried-chicken{/}?",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://gochujang.net/recipes/yangnyeom-fried-chicken.md>; rel=\"alternate\"; type=\"text/markdown\""
+        },
+        {
+          "key": "Vary",
+          "value": "Accept"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/markdown; charset=utf-8"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }
