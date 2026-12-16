@@ -24,6 +24,27 @@ html{scroll-padding-top:112px}h1,h2,h3{text-wrap:balance}::selection{background:
 @media(max-width:760px){.editorial-grid>.recipe-tile:last-child:nth-child(odd) .tile-image img{aspect-ratio:.88}}
 .recipe-tile h3 a{display:block}
 .legal-page h2{font-size:24px;margin:34px 0 10px}.legal-page ul{font-size:14px;line-height:1.85;color:var(--muted);padding-left:20px}.legal-page>p:first-child{margin-top:0}
+.collection-search{margin:0}
+.trouble-block caption{caption-side:top;text-align:left;font-family:var(--serif);font-weight:400;font-size:35px;line-height:1.15;letter-spacing:-.035em;margin-bottom:20px;color:var(--ink)}
+.aeo-header,.aeo-section{border-top:1px solid var(--line);padding-top:46px;padding-bottom:46px}
+.aeo-header .eyebrow{color:var(--red);margin-bottom:14px}
+.aeo-bluf{font-size:16px;line-height:1.85;max-width:78ch;color:var(--ink)}
+.aeo-key-facts{margin-top:24px;padding:20px 24px;background:#eae9dd;border-left:2px solid var(--red)}
+.aeo-key-facts ul{margin:0;padding-left:20px;font-size:14px;line-height:1.8;color:var(--ink)}
+.aeo-key-facts li+li{margin-top:8px}
+.aeo-key-facts a,.aeo-section a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.aeo-section h2{font-size:clamp(32px,3.4vw,46px);margin-bottom:18px}
+.aeo-section>p{font-size:15px;line-height:1.85;max-width:78ch;color:var(--ink)}
+.aeo-table-wrap{margin-top:24px;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}
+.aeo-table{border-collapse:collapse;width:100%;min-width:560px;font-size:13px;line-height:1.7;text-align:left}
+.aeo-table caption{caption-side:top;text-align:left;font-size:12px;color:var(--muted);padding-bottom:12px}
+.aeo-table th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--ink);background:#eae9dd}
+.aeo-table th,.aeo-table td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}
+.aeo-faq-list{margin-top:24px;display:grid;gap:20px;max-width:78ch}
+.aeo-faq-item{border-top:1px solid var(--line);padding-top:18px}
+.aeo-faq-item h3{font-size:22px;line-height:1.25;margin-bottom:8px}
+.aeo-faq-item p{font-size:14px;line-height:1.8;color:var(--muted)}
+@media(max-width:760px){.trouble-block caption{font-size:32px}.aeo-header,.aeo-section{padding-top:34px;padding-bottom:34px}.aeo-key-facts{padding:16px 18px}.aeo-section h2{font-size:30px}}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 @media print{@page{margin:14mm}body{background:white;color:black;font:10pt/1.55 Arial,sans-serif}.site-header,.topline,.site-footer,.recipe-actions,.recipe-hero,.recipe-jump,.related,.breadcrumbs,.search-dialog,.toast,dialog,.skip-link,.menu-toggle,.mobile-menu,.ingredient-help,.ingredient-reset,.ingredient-progress,[data-cook-mode],.recipe-story>.eyebrow{display:none!important}.wrap{padding:0;max-width:none}.recipe-heading{padding:0 0 12px;text-align:left}.recipe-heading h1{font:30pt/1.1 Georgia,serif;max-width:none;margin:8px 0}.recipe-heading>.eyebrow{font-size:8pt;margin:0}.recipe-deck{font-size:11pt;margin:10px 0;max-width:none}.recipe-meta{font-size:9pt}.recipe-story{display:block;padding:10px 0 20px}.recipe-body{display:block;padding:0}.ingredients-panel{padding:18px;border:1px solid #bbb;background:white;margin-bottom:20px}.ingredients-panel h2{font-size:23pt}.ingredients-panel h2 br{display:none}.ingredients-panel fieldset{margin-bottom:15px}.ingredient{font-size:10pt;display:block;padding:5px 0;border:0}.ingredient input{display:none}.ingredient span:before{content:'□ ';color:black}.ingredient:has(input:checked) span{color:black;text-decoration:none}.recipe-timing{font-size:9pt;margin:12px 0;padding:10px 0}.recipe-prose,.method-step,.method-step em,.method-step small{font:10pt/1.6 Arial,sans-serif!important}.method-step{break-inside:avoid;grid-template-columns:26px 1fr;padding:15px 0}.method-step em{background:white;border-color:#999}.before-cooking{background:white;border:1px solid #bbb;margin-bottom:20px;padding:15px}.method-heading h2,.recipe-prose h2{font:22pt/1.2 Georgia,serif}.recipe-prose h3{font-size:16pt}.ingredient-notes{display:block!important}.ingredient-notes summary{font-weight:bold;font-size:12pt}.ingredient-notes>*{display:block!important}.trouble-block{overflow:visible}.trouble-block table{font-size:9pt}.trouble-block td,.trouble-block th{padding:8px}.storage-block{margin-top:20px}a{color:black;text-decoration:none}h2,h3{break-after:avoid}img{max-height:200px}.recipe-timing p+p{margin-top:3px}}

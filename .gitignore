@@ -4,4 +4,8 @@ node_modules/
 work/
 test-results/
 playwright-report/
+dist/_aeo_kv/
+w14-receipts/
+__pycache__/
+*.pyc
 
