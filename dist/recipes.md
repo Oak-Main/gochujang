@@ -4,7 +4,7 @@ canonical_url: "https://gochujang.net/recipes/"
 route: "/recipes/"
 article_id: "gochujang-recipes"
 last_updated: "2026-12-14"
-content_sha256: "36dbd6d3ebd332c304c934c464ff8f48d2da6b3ecc75289c00dc458b875dc15e"
+content_sha256: "cddd135be614e996a0f5fc27206447c577b5ef1e65333c924818932bc9ad299b"
 description: "Browse all 14 Korean and gochujang recipes. Find traditional dishes, modern favorites, and fusion ideas, with ingredients and step-by-step instructions."
 ---
 The Seoul Table · Recipe collection
@@ -14,6 +14,8 @@ The Seoul Table · Recipe collection
 Comforting classics. Something a little fiery. A completely new direction. Find your place at the table.
 
 14 recipes to explore
+
+## Recipe list
 
 ### Gochujang-Glazed Galbi
 

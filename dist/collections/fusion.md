@@ -4,7 +4,7 @@ canonical_url: "https://gochujang.net/collections/fusion/"
 route: "/collections/fusion/"
 article_id: "gochujang-collection-fusion"
 last_updated: "2026-12-14"
-content_sha256: "303e184fab8c3ec884b7e8796e752da0efbfc0f97e88bfe601ae40584d954065"
+content_sha256: "14aeeed9f5dc9f29f4c6faad0793e7c0c30c0d89f943be7f2bb233d9fa7fdf79"
 description: "Cook with gochujang beyond the classics: discover bolognese, birria tacos, shakshuka, miso black cod, and dark chocolate tart recipes."
 ---
 The Seoul Table · Recipe collection
@@ -18,6 +18,8 @@ Cook with gochujang beyond the classics: discover bolognese, birria tacos, shaks
 Explore gochujang in a pasta sauce or a chocolate dessert. Start with Gochujang Bolognese or Gochujang Dark Chocolate Tart .
 
 6 recipes to explore
+
+## Recipe list
 
 ### Rosé Tteokbokki
 

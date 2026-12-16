@@ -4,7 +4,7 @@ canonical_url: "https://gochujang.net/collections/modern/"
 route: "/collections/modern/"
 article_id: "gochujang-collection-modern"
 last_updated: "2026-12-14"
-content_sha256: "f718ca275cd6c18037901f599463888d962dbc27064563d7b9d2e0eb2c1a27b2"
+content_sha256: "2fc1bdee8fe2f2278f5cf401f1d8e9912a64d3eb6e1509515dc846a7a60821d8"
 description: "Explore modern Korean recipes, from buldak fire noodles and yangnyeom chicken to gochujang-glazed galbi. Find ingredients, methods, and cooking notes."
 ---
 The Seoul Table · Recipe collection
@@ -18,6 +18,8 @@ Explore modern Korean recipes, from buldak fire noodles and yangnyeom chicken to
 Choose a noodle dish or a glazed short-rib centerpiece. Start with Buldak Fire Noodles or Gochujang-Glazed Galbi Short Ribs .
 
 5 recipes to explore
+
+## Recipe list
 
 ### Gochujang-Glazed Galbi
 

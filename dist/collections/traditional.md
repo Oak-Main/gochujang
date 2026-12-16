@@ -4,7 +4,7 @@ canonical_url: "https://gochujang.net/collections/traditional/"
 route: "/collections/traditional/"
 article_id: "gochujang-collection-traditional"
 last_updated: "2026-12-14"
-content_sha256: "b15bb24fa2435c2fff69ab16dcaf86da36f47a5e88276e545e297b02a1ab5201"
+content_sha256: "bf39b901be202e46eb413c036aca7e1e56b7b2c97d9189d0312f506531ab4505"
 description: "Explore traditional Korean recipes, including dolsot bibimbap, kimchi jjigae, and doenjang jjigae. Find ingredients and step-by-step methods."
 ---
 The Seoul Table · Recipe collection
@@ -18,6 +18,8 @@ Explore traditional Korean recipes, including dolsot bibimbap, kimchi jjigae, an
 Compare a composed rice bowl with a kimchi stew. Start with Dolsot Bibimbap or Kimchi Jjigae .
 
 3 recipes to explore
+
+## Recipe list
 
 ### Dolsot Bibimbap
 
