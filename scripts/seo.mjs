@@ -190,6 +190,15 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
       const schema = JSON.parse(node.text());
       delete schema.aggregateRating;
       delete schema.nutrition;
+      // Google: "Don't use a tag that's actually a recipeCategory or
+      // recipeCuisine." The recipe records build keywords from exactly those two
+      // fields. A term that repeats one of them is dropped, and when nothing else
+      // is held the property is left out.
+      if (typeof schema.keywords === 'string') {
+        const facets = [schema.recipeCategory, schema.recipeCuisine].map(field => String(field ?? '').trim().toLowerCase());
+        const terms = schema.keywords.split(',').map(term => term.trim()).filter(term => term && !facets.includes(term.toLowerCase()));
+        if (terms.length) schema.keywords = terms.join(', '); else delete schema.keywords;
+      }
       schema['@id'] = `${canonical}#recipe`;
       schema.inLanguage = 'en';
       schema.author = {'@type':'Organization','@id':org['@id'],name:org.name,url:`${domain}/about/`};
