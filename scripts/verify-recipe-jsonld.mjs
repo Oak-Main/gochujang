@@ -25,7 +25,8 @@ const failures=[];
 const plain=html=>load(`<div>${html}</div>`)('div').first().text().replace(/\s+/g,' ').trim();
 const words=text=>text.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const text=value=>typeof value==='string'&&value.trim().length>0;
-const visibleWords=html=>words(plain(html.replace(/<script\b[\s\S]*?<\/script>/g,' ').replace(/<style\b[\s\S]*?<\/style>/g,' ')));
+// Parse rather than regex-strip: a parser drops every <script>/<style>, whatever its case or spacing.
+const visibleWords=html=>{const $=load(html);$('script,style').remove();return words($.root().text().replace(/\s+/g,' ').trim());};
 const nodesOf=blocks=>blocks.flatMap(block=>block['@graph']||[block]);
 
 /** Every way one recipe page's structured data breaks a rule; empty when it keeps them all. */
