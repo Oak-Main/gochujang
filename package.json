@@ -9,7 +9,7 @@
   "packageManager": "pnpm@11.25.0",
   "scripts": {
     "import:recipes": "node scripts/import-recipes.mjs",
-    "build": "node scripts/legal-build.mjs --check-only && node scripts/build.mjs && node scripts/legal-build.mjs --out dist",
+    "build": "node scripts/legal-build.mjs --check-only && node scripts/build.mjs && node scripts/legal-build.mjs --out dist && node scripts/build-symbiotic-geo.mjs --dist-dir dist --domain-id dom_gochujang --canonical-origin https://gochujang.net --vertical CULINARY_RECIPE --citation https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart --citation https://www.fda.gov/food/food-labeling-nutrition/food-allergies",
     "dev": "node scripts/serve.mjs",
     "test": "node scripts/verify.mjs && node scripts/verify-seo.mjs && node scripts/verify-editorial.mjs && node scripts/verify-responsive-sizes.mjs && node scripts/verify-recipe-jsonld.mjs",
     "optimize:media": "node scripts/optimize-media.mjs",

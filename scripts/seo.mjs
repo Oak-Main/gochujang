@@ -222,10 +222,13 @@ export async function enhanceSite({root, recipes, images, editorial, domain, bra
       graph.push({'@type':'ItemList','@id':`${canonical}#recipes`,name:title.split(' | ')[0],numberOfItems:slugs.length,itemListElement:slugs.map((slug,index)=>({'@type':'ListItem',position:index+1,url:`${domain}/recipes/${slug}/`}))});
       page.mainEntity={'@id':`${canonical}#recipes`};
     } else if (gochujang && route === '/') {
-      graph.push({'@type':'ItemList','@id':`${canonical}#recipes`,name:'Gochujang Published Korean Recipe Collection',numberOfItems:recipes.length,itemListElement:recipes.map((r,index)=>({'@type':'ListItem',position:index+1,name:r.title,url:`${domain}/recipes/${r.slug}/`}))});
-      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,mainEntity:HOME_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+      graph.push({'@type':'ItemList','@id':`${canonical}#recipes`,name:'Gochujang Published Korean Recipe Collection',numberOfItems:recipes.length,isPartOf:{'@id':website['@id']},itemListElement:recipes.map((r,index)=>({'@type':'ListItem',position:index+1,name:r.title,url:`${domain}/recipes/${r.slug}/`}))});
+      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,isPartOf:{'@id':website['@id']},mainEntity:HOME_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+      page.mainEntity={'@id':`${canonical}#recipes`};
     } else if (gochujang && route === '/about/') {
-      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,mainEntity:ABOUT_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+      graph.push({'@type':'DefinedTermSet','@id':`${canonical}#lanes`,name:'Gochujang Recipe Lanes & Korean Jang Editorial Standards',description:'Editorial definitions for Traditional, Modern, and Fusion recipe lanes on Gochujang.net.',isPartOf:{'@id':website['@id']},hasDefinedTerm:[{'@type':'DefinedTerm',name:'Traditional',description:'Foundational Korean dishes such as Dolsot Bibimbap, Kimchi Jjigae, and Doenjang Jjigae.'},{'@type':'DefinedTerm',name:'Modern',description:'Contemporary Korean favorites featuring gochujang and ssamjang.'},{'@type':'DefinedTerm',name:'Fusion',description:'Cross-culinary dishes built around fermented gochujang.'}]});
+      graph.push({'@type':'FAQPage','@id':`${canonical}#faq`,isPartOf:{'@id':website['@id']},mainEntity:ABOUT_FAQ_ITEMS.map(item=>({'@type':'Question',name:item.question,acceptedAnswer:{'@type':'Answer',text:item.answer}}))});
+      page.mainEntity={'@id':`${canonical}#lanes`};
     }
     $('head').append(`<script type="application/ld+json" data-site-schema>${json({'@context':'https://schema.org','@graph':graph})}</script>`);
     await writeFile(file, $.html());
