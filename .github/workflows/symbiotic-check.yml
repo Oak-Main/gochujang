@@ -1,0 +1,55 @@
+name: Symbiotic AEO + GEO Check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: symbiotic-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  symbiotic-aeo-geo-lint:
+    name: Symbiotic AEO + GEO Lint (AGL-001..AGL-006)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Setup pnpm
+        run: corepack enable && corepack prepare pnpm@11.25.0 --activate
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build site with Symbiotic GEO enrichment
+        run: pnpm build
+
+      - name: Capture PR diff
+        run: |
+          git fetch origin ${{ github.base_ref }} --depth=1 || true
+          git diff --unified=0 origin/${{ github.base_ref }}...HEAD > /tmp/caller-pr.diff || true
+
+      - name: Run Symbiotic AEO + GEO linter
+        run: |
+          node scripts/aeo-geo-lint.mjs \
+            --workspace-dir . \
+            --dist-dir dist \
+            --domain-id dom_gochujang \
+            --canonical-origin https://gochujang.net \
+            --vertical CULINARY_RECIPE \
+            --layout-lock-status STANDARD \
+            --diff-file /tmp/caller-pr.diff \
+            --report-out /tmp/aeo-geo-lint-report.json
